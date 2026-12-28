@@ -19,3 +19,4 @@ This is an action that does a spell check by referring to my public dictionary. 
 pre-commit は cpplint や clang-format などを使用してコードのミス検知と修正をしてくれます。
 
 The pre-commit will use cpplint, clang-format, etc. to detect and fix mistakes in your code.
+

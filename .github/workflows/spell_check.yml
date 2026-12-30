@@ -12,7 +12,7 @@ jobs:
 
       - name: Retrieve spell check dictionary
         run: |
-          curl --silent --show-error \
+          curl --silent --show-error --fail \
             --output .github/workflows/.cspell.json \
             https://raw.githubusercontent.com/1222-takeshi/sample_spell_dict/main/cspell/.cspell.json
       - uses: streetsidesoftware/cspell-action@v1.3.4

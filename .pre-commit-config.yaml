@@ -1,3 +1,4 @@
+# cspell:words autoupdate linebreak builtins docstrings
 # To install:
 #
 #     pip install pre-commit
